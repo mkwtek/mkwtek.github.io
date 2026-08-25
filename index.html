@@ -1,10 +1,127 @@
-<html>
- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Matt Whitcomb</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;0,900&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --font-family: "Roboto", sans-serif;
+    --bg-color: #fcfcfc;
+    --color-primary-accent: hsl(190, 70%, 30%);
+    --color-link-hover: #a10171;
+    --primary-shadow: #8b8eaf;
+    --transition: 0.3s;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-family);
+    background-color: var(--bg-color);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+  }
+
+  main {
+    max-width: 32rem;
+    width: 100%;
+    text-align: center;
+  }
+
+  h1 {
+    color: var(--color-primary-accent);
+    font-size: clamp(1.8rem, 5vw, 2.4rem);
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+  }
+
+  p.tagline {
+    color: #555;
+    font-size: 1.05rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  a.hub-link {
+    display: block;
+    background-color: #fff;
+    border: 2px solid var(--color-primary-accent);
+    border-radius: 11px;
+    box-shadow: 0 3px 10px var(--primary-shadow);
+    padding: 1.1rem 1.5rem;
+    text-decoration: none;
+    color: var(--color-primary-accent);
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: var(--transition);
+  }
+
+  a.hub-link:hover,
+  a.hub-link:focus-visible {
+    background-color: var(--color-primary-accent);
+    color: #fff;
+    outline: none;
+  }
+
+  a.hub-link span.link-sub {
+    display: block;
+    font-weight: 400;
+    font-size: 0.85rem;
+    margin-top: 0.2rem;
+    opacity: 0.8;
+  }
+
+  footer {
+    margin-top: 2.5rem;
+    font-size: 0.8rem;
+    color: #999;
+  }
+
+  footer a {
+    color: var(--color-primary-accent);
+  }
+</style>
+</head>
 <body>
-  <h1>Matt Whitcomb</h1>
-  <p>Welcome to my website!</p>
-  <img src="https://content.codecademy.com/articles/github-pages-via-web-app/happy-ice-cream.gif" />
-  <p>If you are looking for my portfolio you may have only part of the url try --> https://mkwtek.github.io/portfolio/ </p>
+
+  <main>
+    <h1>Matt Whitcomb</h1>
+    <p class="tagline">Web Developer &amp; Digital Consultant</p>
+
+    <div class="links">
+      <a class="hub-link" href="https://mkwtek.github.io/portfolio/">
+        Portfolio
+        <span class="link-sub">Projects, skills, and case studies</span>
+      </a>
+
+      <a class="hub-link" href="https://mkwtek.github.io/resume/">
+        Resume
+        <span class="link-sub">Full resume, downloadable PDF included</span>
+      </a>
+    </div>
+
+    <footer>
+      <a href="https://www.linkedin.com/in/mattkwhitcomb/" target="_blank">LinkedIn</a>
+      &nbsp;&middot;&nbsp;
+      <a href="https://github.com/mkwtek" target="_blank">GitHub</a>
+    </footer>
+  </main>
+
 </body>
- 
 </html>
