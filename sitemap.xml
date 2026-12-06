@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap for mkwtek.github.io (added 12/07/26): the hub page plus the portfolio and resume
+     project sites, which live under the same domain. Update lastmod when a page changes. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://mkwtek.github.io/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://mkwtek.github.io/portfolio/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://mkwtek.github.io/resume/</loc><lastmod>2026-12-07</lastmod></url>
+</urlset>

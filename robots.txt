@@ -1,0 +1,7 @@
+# robots.txt for mkwtek.github.io (added 12/07/26)
+# GitHub Pages only reads robots.txt at the root of the domain, so this one file covers
+# the hub page plus the portfolio (/portfolio/) and resume (/resume/) project sites.
+User-agent: *
+Allow: /
+
+Sitemap: https://mkwtek.github.io/sitemap.xml
